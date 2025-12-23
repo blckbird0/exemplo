@@ -1,0 +1,118 @@
+body {
+  min-height:100vh;
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  background: linear-gradient(135deg, #fdfdfd, #e6f7ff);
+  padding:60px 20px;
+  font-family:'Inter', sans-serif;
+}
+
+.container {
+  max-width:720px;
+  width:100%;
+  background:#ffffffee;
+  padding:40px 30px;
+  border-radius:20px;
+  text-align:center;
+  border:4px solid #136a67;
+  margin:0 auto;
+}
+
+.product-center {
+  display:block;
+  margin:0 auto 20px auto;
+  max-width:280px;
+}
+
+h1 {
+  font-size:32px;
+  font-weight:800;
+  margin-bottom:16px;
+  color:#136a67;
+}
+
+.subtitle {
+  font-size:16px;
+  margin-bottom:24px;
+  color:#333;
+}
+
+.countdown {
+  background:#136a67;
+  padding:12px;
+  border-radius:12px;
+  font-weight:700;
+  margin-bottom:24px;
+  color:#fff;
+}
+
+.claims {
+  list-style:none;
+  text-align:left;
+  margin-bottom:28px;
+}
+.claims li {
+  background:#e6fff9;
+  padding:12px 14px;
+  border-radius:10px;
+  margin-bottom:10px;
+  font-size:14px;
+  color:#136a67;
+}
+
+.pricing {
+  background:#f0fff9;
+  border-radius:16px;
+  padding:20px;
+  margin-bottom:28px;
+}
+.discount {
+  display:inline-block;
+  background:#136a67;
+  color:#fff;
+  padding:6px 14px;
+  border-radius:999px;
+  font-size:13px;
+  font-weight:800;
+}
+.prices {
+  margin-top:12px;
+}
+.old-price {
+  display:block;
+  text-decoration:line-through;
+  color:#888;
+}
+.new-price {
+  font-size:36px;
+  font-weight:900;
+  color:#136a67;
+}
+.price-note {
+  font-size:13px;
+  color:#333;
+  margin-top:8px;
+}
+
+.cta {
+  width:100%;
+  background: linear-gradient(135deg, #136a67, #000000);
+  color:#fff;
+  border:none;
+  padding:18px;
+  font-size:18px;
+  font-weight:800;
+  border-radius:14px;
+  cursor:pointer;
+  margin-bottom:16px;
+}
+.cta:hover {
+  transform:scale(1.03);
+}
+
+.disclaimer {
+  font-size:12px;
+  color:#555;
+  margin-top:18px;
+}

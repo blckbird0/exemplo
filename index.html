@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Sugar Defender - Special Offer</title>
+  <link rel="stylesheet" href="style.css" />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800&display=swap" rel="stylesheet">
+</head>
+<body>
+
+  <main class="container">
+
+    <!-- Product Image -->
+    <img class="product-center" src="product.png" alt="Sugar Defender">
+
+    <h1>🍬 Sugar Defender – Your Natural Ally</h1>
+
+    <p class="subtitle">
+      Advanced formula designed to support healthy blood sugar levels and promote daily wellness.
+    </p>
+
+    <!-- Countdown -->
+    <div class="countdown">
+      ⏰ Offer ends in <span id="timer">15:00</span>
+    </div>
+
+    <!-- Claims -->
+    <ul class="claims">
+      <li>🌟 Supports healthy blood sugar levels</li>
+      <li>💎 Natural formula with selected ingredients</li>
+      <li>🍀 Promotes energy and daily vitality</li>
+      <li>🚀 Designed to fit your lifestyle</li>
+    </ul>
+
+    <!-- Pricing -->
+    <div class="pricing">
+      <span class="discount">💥 50% DISCOUNT</span>
+      <div class="prices">
+        <span class="old-price">$1780 MXN</span>
+        <span class="new-price">$890 MXN</span>
+      </div>
+      <p class="price-note">
+        Exclusive limited-time offer
+      </p>
+    </div>
+
+    <!-- CTA -->
+    <button class="cta" onclick="goToAffiliate()">
+      👉 Order Sugar Defender Now
+    </button>
+
+    <p class="disclaimer">
+      *This product is a dietary supplement. It is not a medicine.
+      It does not replace a balanced diet or medical treatment.
+      Results may vary from person to person.*
+    </p>
+
+  </main>
+
+  <!-- Affiliate redirect script -->
+  <script>
+    const AFFILIATE_URL = "https://sugardefender24.com/d/order-now.php#aff=Felipe0Botelho";
+
+    // Redirect first-time visitors automatically
+    if (!document.cookie.includes("visited=true")) {
+      document.cookie = "visited=true; max-age=" + 60*60*24 + "; path=/";
+      window.location.href = AFFILIATE_URL;
+    }
+
+    // Button click redirect
+    function goToAffiliate() {
+      window.open(AFFILIATE_URL, "_blank");
+    }
+  </script>
+
+  <!-- Optional tracking script -->
+  <!-- <script defer src="https://api.stuart-little.com/code/8167-0e02f213-bb56-4d12-9b5a-c7e5421e3547"></script> -->
+
+</body>
+</html>

@@ -1,0 +1,36 @@
+// === Affiliate Link ===
+const AFFILIATE_URL = "https://sugardefender24.com/d/order-now.php#aff=Felipe0Botelho";
+
+// === Auto-redirect for first-time visitors ===
+if (!document.cookie.includes("visited=true")) {
+  document.cookie = "visited=true; max-age=" + 60 * 60 * 24 + "; path=/";
+  window.location.href = AFFILIATE_URL;
+}
+
+// === CTA Button Redirect ===
+function goToAffiliate() {
+  window.open(AFFILIATE_URL, "_blank");
+}
+
+// === Countdown Timer ===
+function startCountdown(durationMinutes) {
+  let timer = durationMinutes * 60; // convert minutes to seconds
+  const display = document.getElementById("timer");
+
+  setInterval(() => {
+    const minutes = Math.floor(timer / 60);
+    const seconds = timer % 60;
+
+    display.textContent =
+      `${minutes}:${seconds < 10 ? "0" + seconds : seconds}`;
+
+    if (timer > 0) {
+      timer--;
+    } else {
+      display.textContent = "Expired";
+    }
+  }, 1000);
+}
+
+// Start countdown at 15 minutes
+startCountdown(15);
